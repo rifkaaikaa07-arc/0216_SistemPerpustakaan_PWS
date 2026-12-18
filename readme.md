@@ -1,5 +1,5 @@
 #hasil erd dari sistem perpustakaan
-![alt text](<image (1).png>)
+![alt text](<ERD (2).png>)
 
 #hasil use case 
-![alt text](<use case (1).png>)
+![alt text](<use case.png>)
